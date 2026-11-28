@@ -331,7 +331,7 @@ Exit load of 1% if redeemed within 1 year
 HDFC Liquid Fund
 Debt
 Moderate
-5,647.48
+5,648.54
 0.2
 6.5%
 6.9%
