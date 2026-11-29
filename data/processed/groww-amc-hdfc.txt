@@ -158,19 +158,6 @@ Very High
 5
 ₹3,665
 Exit load of 1%, if redeemed within 30 days.
-HDFC Flexi Cap Fund
-Equity
-Very High
-2,410.36
-0.74
-5.6%
-17.6%
-18.6%
-19.1%
-17.2%
-5
-₹1,10,441
-Exit load of 1% if redeemed within 1 year
 HDFC Defence Fund
 Equity
 Very High
@@ -184,6 +171,19 @@ Very High
 --
 ₹11,130
 Exit load of 1%, if redeemed within 1 year.
+HDFC Flexi Cap Fund
+Equity
+Very High
+2,410.36
+0.74
+5.6%
+17.6%
+18.6%
+19.1%
+17.2%
+5
+₹1,10,441
+Exit load of 1% if redeemed within 1 year
 HDFC Mid Cap Fund
 Equity
 Very High
@@ -347,8 +347,8 @@ Returns calculator
 Fund Name
 Select a Fund
 HDFC Pharma And Healthcare Fund Direct Growth
-HDFC Flexi Cap Direct Plan Growth
 HDFC Defence Fund Direct Growth
+HDFC Flexi Cap Direct Plan Growth
 HDFC Mid Cap Fund Direct Growth
 HDFC Silver ETF FoF Direct Growth
 HDFC Small Cap Fund Direct Growth
@@ -442,17 +442,6 @@ AUM
 ₹3,665Cr
 1Y Returns
 33.6%
-HDFC Flexi Cap Direct Plan Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 17.56% & 18.6%. The HDFC Flexi Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Flexi Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹1,10,441Cr
-1Y Returns
-5.6%
 HDFC Defence Fund Direct Growth
 Fund Performance:
 The HDFC Defence Fund comes under the Equity category of HDFC Mutual Funds.
@@ -464,6 +453,17 @@ AUM
 ₹11,130Cr
 1Y Returns
 25.3%
+HDFC Flexi Cap Direct Plan Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 17.56% & 18.6%. The HDFC Flexi Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Flexi Cap Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹1,10,441Cr
+1Y Returns
+5.6%
 HDFC Mid Cap Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 15.81% & 19.46%. The HDFC Mid Cap Fund comes under the Equity category of HDFC Mutual Funds.
