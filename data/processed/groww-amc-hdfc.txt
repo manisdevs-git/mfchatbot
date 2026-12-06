@@ -289,6 +289,20 @@ Very High
 5
 ₹26,955
 Exit load of 1% if redeemed within 1 year
+HDFC Liquid Fund
+Debt
+Moderate
+5,656.82
+0.2
+6.5%
+6.9%
+6.5%
+5.7%
+6.0%
+3
+₹71,083
+Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
+See more
 HDFC BSE Sensex Index Fund
 Equity
 Very High
@@ -315,20 +329,6 @@ Very High
 --
 ₹9,726
 Exit load of 1%, if redeemed within 1 month.
-HDFC Liquid Fund
-Debt
-Moderate
-5,655.73
-0.2
-6.5%
-6.9%
-6.5%
-5.7%
-6.0%
-3
-₹71,083
-Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
-See more
 HDFC Large Cap Fund
 Equity
 Very High
@@ -357,9 +357,9 @@ HDFC Balanced Advantage Fund Direct Growth
 HDFC Multi Cap Fund Direct Growth
 HDFC Transportation and Logistics Fund Direct Growth
 HDFC Focused Fund Direct Growth
+HDFC Liquid Direct Plan Growth
 HDFC BSE Sensex Index Fund Direct Growth
 HDFC Manufacturing Fund Direct Growth
-HDFC Liquid Direct Plan Growth
 HDFC Large Cap Fund Direct Growth
 No Data Available
 Key information
@@ -552,6 +552,17 @@ AUM
 ₹26,955Cr
 1Y Returns
 6.1%
+HDFC Liquid Direct Plan Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 6.87% & 6.45%. The HDFC Liquid Fund comes under the Debt category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Liquid Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹71,083Cr
+1Y Returns
+6.5%
 HDFC BSE Sensex Index Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 7.68% & 8.76%. The HDFC BSE Sensex Index Fund comes under the Equity category of HDFC Mutual Funds.
@@ -574,17 +585,6 @@ AUM
 ₹9,726Cr
 1Y Returns
 12.2%
-HDFC Liquid Direct Plan Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 6.87% & 6.45%. The HDFC Liquid Fund comes under the Debt category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Liquid Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹71,083Cr
-1Y Returns
-6.5%
 HDFC Large Cap Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 8.83% & 12.45%. The HDFC Large Cap Fund comes under the Equity category of HDFC Mutual Funds.
