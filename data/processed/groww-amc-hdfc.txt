@@ -184,19 +184,6 @@ Very High
 5
 ₹1,10,441
 Exit load of 1% if redeemed within 1 year
-HDFC Mid Cap Fund
-Equity
-Very High
-231.59
-0.73
-3.3%
-14.2%
-18.9%
-22.4%
-17.9%
-4
-₹1,00,687
-Exit load of 1% if redeemed within 1 year.
 HDFC Silver ETF FoF
 Commodities
 Very High
@@ -210,6 +197,19 @@ Very High
 4
 ₹3,787
 Exit load of 1%, if redeemed within 15 days.
+HDFC Mid Cap Fund
+Equity
+Very High
+231.59
+0.73
+3.3%
+14.2%
+18.9%
+22.4%
+17.9%
+4
+₹1,00,687
+Exit load of 1% if redeemed within 1 year.
 HDFC NIFTY 50 Index Fund
 Equity
 Very High
@@ -349,8 +349,8 @@ Select a Fund
 HDFC Defence Fund Direct Growth
 HDFC Pharma And Healthcare Fund Direct Growth
 HDFC Flexi Cap Direct Plan Growth
-HDFC Mid Cap Fund Direct Growth
 HDFC Silver ETF FoF Direct Growth
+HDFC Mid Cap Fund Direct Growth
 HDFC NIFTY 50 Index Fund Direct Growth
 HDFC Small Cap Fund Direct Growth
 HDFC Balanced Advantage Fund Direct Growth
@@ -464,17 +464,6 @@ AUM
 ₹1,10,441Cr
 1Y Returns
 7.3%
-HDFC Mid Cap Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 14.24% & 18.87%. The HDFC Mid Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Mid Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹1,00,687Cr
-1Y Returns
-3.3%
 HDFC Silver ETF FoF Direct Growth
 Fund Performance:
 The HDFC Silver ETF FoF comes under the Commodities category of HDFC Mutual Funds.
@@ -486,6 +475,17 @@ AUM
 ₹3,787Cr
 1Y Returns
 -14.8%
+HDFC Mid Cap Fund Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 14.24% & 18.87%. The HDFC Mid Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Mid Cap Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹1,00,687Cr
+1Y Returns
+3.3%
 HDFC NIFTY 50 Index Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 8.43% & 9.33%. The HDFC NIFTY 50 Index Fund comes under the Equity category of HDFC Mutual Funds.
