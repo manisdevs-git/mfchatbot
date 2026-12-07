@@ -316,6 +316,19 @@ Very High
 1
 ₹8,216
 Exit load of 0.25% if redeemed within 3 days
+HDFC Short Term Fund
+Debt
+Moderate
+35.55
+0.39
+4.4%
+7.2%
+6.5%
+6.9%
+7.2%
+3
+₹13,966
+-
 HDFC Manufacturing Fund
 Equity
 Very High
@@ -329,19 +342,6 @@ Very High
 --
 ₹9,726
 Exit load of 1%, if redeemed within 1 month.
-HDFC Large Cap Fund
-Equity
-Very High
-1,286.99
-1.0
-1.2%
-8.8%
-12.4%
-13.8%
-13.6%
-4
-₹37,466
-Exit load of 1% if redeemed within 1 year
 View All
 Returns calculator
 Fund Name
@@ -359,8 +359,8 @@ HDFC Transportation and Logistics Fund Direct Growth
 HDFC Focused Fund Direct Growth
 HDFC Liquid Direct Plan Growth
 HDFC BSE Sensex Index Fund Direct Growth
+HDFC Short Term Fund Direct Plan Growth
 HDFC Manufacturing Fund Direct Growth
-HDFC Large Cap Fund Direct Growth
 No Data Available
 Key information
 about HDFC Mutual Fund
@@ -574,6 +574,17 @@ AUM
 ₹8,216Cr
 1Y Returns
 -1.0%
+HDFC Short Term Fund Direct Plan Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 7.18% & 6.49%. The HDFC Short Term Fund comes under the Debt category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Short Term Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹13,966Cr
+1Y Returns
+4.4%
 HDFC Manufacturing Fund Direct Growth
 Fund Performance:
 The HDFC Manufacturing Fund comes under the Equity category of HDFC Mutual Funds.
@@ -585,17 +596,6 @@ AUM
 ₹9,726Cr
 1Y Returns
 12.2%
-HDFC Large Cap Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 8.83% & 12.45%. The HDFC Large Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Large Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹37,466Cr
-1Y Returns
-1.2%
 View Mutual Funds from Other AMCs
 SEE ALL
 Canara Robeco Mutual Fund
