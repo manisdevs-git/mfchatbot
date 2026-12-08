@@ -123,7 +123,7 @@ HDFC Mutual Fund
 AUM
 ₹9,33,671.14Cr
 No of Schemes
-84
+85
 AMC Age
 26 years
 HDFC Asset Management Company Ltd., or
@@ -145,164 +145,86 @@ Expense Ratio
 Rating
 Fund Size (in Cr)
 Exit Load
-HDFC Defence Fund
-Equity
-Very High
-32.32
-0.89
-34.6%
-31.1%
---
---
---
---
-₹11,130
-Exit load of 1%, if redeemed within 1 year.
-HDFC Pharma And Healthcare Fund
-Equity
-Very High
-24.83
-1.05
-39.1%
-31.4%
---
---
---
-5
-₹3,665
-Exit load of 1%, if redeemed within 30 days.
-HDFC Flexi Cap Fund
-Equity
-Very High
-2,456.38
-0.74
-7.5%
-16.0%
-18.8%
-19.9%
-17.4%
-5
-₹1,10,441
-Exit load of 1% if redeemed within 1 year
-HDFC Silver ETF FoF
-Commodities
-Very High
-26.08
-0.22
--11.7%
-27.0%
---
---
---
-4
-₹3,787
-Exit load of 1%, if redeemed within 15 days.
-HDFC Mid Cap Fund
-Equity
-Very High
-233.53
-0.73
-3.9%
-14.2%
-19.1%
-22.7%
-18.0%
-4
-₹1,00,687
-Exit load of 1% if redeemed within 1 year.
-HDFC NIFTY 50 Index Fund
-Equity
-Very High
-253.75
-0.29
--0.3%
-8.4%
-9.6%
-12.6%
-13.3%
-2
-₹22,727
-Exit load of 0.25% if redeemed within 3 days
-HDFC Small Cap Fund
-Equity
-Very High
-157.25
-0.79
--0.7%
-7.6%
-14.4%
-21.2%
-17.9%
-2
-₹38,960
-Exit load of 1% if redeemed within 1 year
-HDFC Balanced Advantage Fund
+HDFC Equity Savings Fund
 Hybrid
-Very High
-593.01
-0.76
-2.5%
-10.2%
-15.3%
-16.3%
-14.3%
-5
-₹1,01,431
-Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 year.
-See more
-HDFC Multi Cap Fund
-Equity
-Very High
-20.44
-0.94
-1.0%
+High
+79.77
+1.32
+4.7%
+8.5%
+9.1%
+10.5%
 9.9%
---
---
---
-2
-₹19,080
-Exit load of 1% if redeemed within 1 year.
-HDFC Focused Fund
-Equity
-Very High
-289.88
-0.82
-6.2%
-15.7%
-19.1%
-20.1%
-16.2%
-5
-₹26,955
-Exit load of 1% if redeemed within 1 year
-HDFC Transportation and Logistics Fund
-Equity
-Very High
-21.04
-1.13
-12.9%
-22.5%
---
---
---
---
-₹2,004
-Exit load of 1%, if redeemed within 30 days.
-HDFC Liquid Fund
+3
+₹5,445
+Exit load For units in excess of 15% of the investment,1% will be charged for redemption within 1 month.
+See more
+HDFC Gilt Fund
 Debt
 Moderate
-5,658.24
-0.2
-6.5%
-6.9%
-6.5%
-5.7%
-6.0%
+60.49
+0.46
+2.8%
+6.1%
+5.3%
+5.9%
+5.5%
 3
-₹71,083
-Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
+₹1,771
+-
+HDFC Overnight Fund
+Debt
+Low
+4,136.72
+0.11
+5.3%
+5.9%
+5.8%
+5.1%
+5.3%
+3
+₹13,382
+-
+HDFC Multi Asset Allocation Fund
+Hybrid
+Very High
+87.51
+1.02
+3.6%
+11.5%
+11.5%
+14.4%
+11.8%
+3
+₹5,685
+Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 12 months.
 See more
+HDFC Medium to Long Term Fund
+Debt
+Moderate
+67.34
+0.8
+3.1%
+6.5%
+5.6%
+6.0%
+5.4%
+3
+₹799
+-
+HDFC ELSS - Tax Saver Fund
+Equity
+Very High
+1,602.62
+1.18
+1.0%
+12.4%
+15.7%
+17.1%
+14.4%
+5
+₹15,108
+-
 HDFC BSE Sensex Index Fund
 Equity
 Very High
@@ -316,51 +238,130 @@ Very High
 1
 ₹8,216
 Exit load of 0.25% if redeemed within 3 days
-HDFC Manufacturing Fund
+HDFC Value Fund
 Equity
 Very High
-12.62
-0.93
-12.8%
---
---
---
---
---
-₹9,726
-Exit load of 1%, if redeemed within 1 month.
-HDFC Short Term Fund
+937.62
+1.08
+8.3%
+14.5%
+15.1%
+17.7%
+15.7%
+4
+₹8,037
+Exit load of 1% if redeemed within 1 year
+HDFC Ultra Short to Short Term Fund
 Debt
 Moderate
-35.59
-0.39
-4.4%
-7.2%
-6.5%
-6.9%
-7.2%
+68.23
+0.46
+5.7%
+7.3%
+6.8%
+6.7%
+7.0%
 3
-₹13,966
+₹15,011
+-
+HDFC Income Plus Arbitrage Active FoF Fund
+Hybrid
+Moderate
+46.18
+0.02
+5.0%
+7.3%
+10.4%
+12.8%
+11.6%
+--
+₹2,672
+-
+HDFC Money Market Fund
+Debt
+Moderate
+6,388.71
+0.22
+6.5%
+7.3%
+6.8%
+6.4%
+6.7%
+3
+₹28,465
+-
+HDFC Retirement Fund
+Hybrid
+Very High
+44.32
+1.11
+-1.8%
+7.4%
+10.3%
+13.8%
+13.3%
+2
+₹1,521
+-
+HDFC Retirement Fund
+Equity
+Very High
+59.33
+0.9
+0.6%
+9.8%
+13.7%
+18.6%
+16.5%
+3
+₹6,711
+-
+HDFC Multi Asset Active FoF Fund
+Hybrid
+Very High
+21.22
+0.14
+4.5%
+12.2%
+13.4%
+--
+--
+3
+₹5,889
+Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 365 days.
+See more
+HDFC NIFTY Next 50 Index Fund
+Equity
+Very High
+17.46
+0.37
+7.8%
+13.4%
+12.2%
+--
+--
+4
+₹2,554
 -
 View All
 Returns calculator
 Fund Name
 Select a Fund
-HDFC Defence Fund Direct Growth
-HDFC Pharma And Healthcare Fund Direct Growth
-HDFC Flexi Cap Direct Plan Growth
-HDFC Silver ETF FoF Direct Growth
-HDFC Mid Cap Fund Direct Growth
-HDFC NIFTY 50 Index Fund Direct Growth
-HDFC Small Cap Fund Direct Growth
-HDFC Balanced Advantage Fund Direct Growth
-HDFC Multi Cap Fund Direct Growth
-HDFC Focused Fund Direct Growth
-HDFC Transportation and Logistics Fund Direct Growth
-HDFC Liquid Direct Plan Growth
+HDFC Equity Savings Direct Plan Growth
+HDFC Gilt Fund Direct Growth
+HDFC Overnight Fund Direct Growth
+HDFC Multi Asset Allocation Fund Direct Growth
+HDFC Medium to Long Term Fund Direct Growth
+HDFC ELSS Tax Saver Fund Direct Plan Growth
 HDFC BSE Sensex Index Fund Direct Growth
-HDFC Manufacturing Fund Direct Growth
-HDFC Short Term Fund Direct Plan Growth
+HDFC Value Fund Direct Plan Growth
+HDFC Ultra Short to Short Term Fund Direct Growth
+HDFC Income Plus Arbitrage Active FoF Direct Growth
+HDFC Money Market Fund Direct Growth
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+HDFC Retirement Fund Equity Plan Direct Growth
+HDFC Multi Asset Active FoF Direct Growth
+HDFC NIFTY Next 50 Index Fund Direct Growth
 No Data Available
 Key information
 about HDFC Mutual Fund
@@ -431,138 +432,72 @@ Let's have a closer look
 Now let us jump and check about these top
 15
 mutual fund schemes.
-HDFC Defence Fund Direct Growth
+HDFC Equity Savings Direct Plan Growth
 Fund Performance:
-The HDFC Defence Fund comes under the Equity category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 8.49% & 9.06%. The HDFC Equity Savings Fund comes under the Hybrid category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Defence Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Equity Savings Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹11,130Cr
+₹5,445Cr
 1Y Returns
-34.6%
-HDFC Pharma And Healthcare Fund Direct Growth
+4.7%
+HDFC Gilt Fund Direct Growth
 Fund Performance:
-The HDFC Pharma And Healthcare Fund comes under the Equity category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 6.06% & 5.33%. The HDFC Gilt Fund comes under the Debt category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Pharma And Healthcare Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Gilt Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹3,665Cr
+₹1,771Cr
 1Y Returns
-39.1%
-HDFC Flexi Cap Direct Plan Growth
+2.8%
+HDFC Overnight Fund Direct Growth
 Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 16% & 18.82%. The HDFC Flexi Cap Fund comes under the Equity category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 5.92% & 5.77%. The HDFC Overnight Fund comes under the Debt category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Flexi Cap Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Overnight Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹1,10,441Cr
+₹13,382Cr
 1Y Returns
-7.5%
-HDFC Silver ETF FoF Direct Growth
+5.3%
+HDFC Multi Asset Allocation Fund Direct Growth
 Fund Performance:
-The HDFC Silver ETF FoF comes under the Commodities category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 11.53% & 11.52%. The HDFC Multi Asset Allocation Fund comes under the Hybrid category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Silver ETF FoF is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Multi Asset Allocation Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹3,787Cr
+₹5,685Cr
 1Y Returns
--11.7%
-HDFC Mid Cap Fund Direct Growth
+3.6%
+HDFC Medium to Long Term Fund Direct Growth
 Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 14.23% & 19.11%. The HDFC Mid Cap Fund comes under the Equity category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 6.46% & 5.64%. The HDFC Medium to Long Term Fund comes under the Debt category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Mid Cap Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Medium to Long Term Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹1,00,687Cr
+₹799Cr
 1Y Returns
-3.9%
-HDFC NIFTY 50 Index Fund Direct Growth
+3.1%
+HDFC ELSS Tax Saver Fund Direct Plan Growth
 Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 8.36% & 9.55%. The HDFC NIFTY 50 Index Fund comes under the Equity category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 12.45% & 15.7%. The HDFC ELSS - Tax Saver Fund comes under the Equity category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC NIFTY 50 Index Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC ELSS - Tax Saver Fund is ₹500 and for SIP, it is ₹500.
 Min Investment Amt
-₹100
+₹500
 AUM
-₹22,727Cr
-1Y Returns
--0.3%
-HDFC Small Cap Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 7.6% & 14.38%. The HDFC Small Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Small Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹38,960Cr
-1Y Returns
--0.7%
-HDFC Balanced Advantage Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 10.18% & 15.3%. The HDFC Balanced Advantage Fund comes under the Hybrid category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Balanced Advantage Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹1,01,431Cr
-1Y Returns
-2.5%
-HDFC Multi Cap Fund Direct Growth
-Fund Performance:
-The HDFC Multi Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Multi Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹19,080Cr
+₹15,108Cr
 1Y Returns
 1.0%
-HDFC Focused Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 15.65% & 19.13%. The HDFC Focused Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Focused Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹26,955Cr
-1Y Returns
-6.2%
-HDFC Transportation and Logistics Fund Direct Growth
-Fund Performance:
-The HDFC Transportation and Logistics Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Transportation and Logistics Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹2,004Cr
-1Y Returns
-12.9%
-HDFC Liquid Direct Plan Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 6.87% & 6.45%. The HDFC Liquid Fund comes under the Debt category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Liquid Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹71,083Cr
-1Y Returns
-6.5%
 HDFC BSE Sensex Index Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 7.63% & 8.97%. The HDFC BSE Sensex Index Fund comes under the Equity category of HDFC Mutual Funds.
@@ -574,28 +509,94 @@ AUM
 ₹8,216Cr
 1Y Returns
 -0.7%
-HDFC Manufacturing Fund Direct Growth
+HDFC Value Fund Direct Plan Growth
 Fund Performance:
-The HDFC Manufacturing Fund comes under the Equity category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 14.51% & 15.14%. The HDFC Value Fund comes under the Equity category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Manufacturing Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Value Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹9,726Cr
+₹8,037Cr
 1Y Returns
-12.8%
-HDFC Short Term Fund Direct Plan Growth
+8.3%
+HDFC Ultra Short to Short Term Fund Direct Growth
 Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 7.18% & 6.51%. The HDFC Short Term Fund comes under the Debt category of HDFC Mutual Funds.
+The fund's annualized returns for the past 3 years & 5 years has been around 7.25% & 6.77%. The HDFC Ultra Short to Short Term Fund comes under the Debt category of HDFC Mutual Funds.
 Minimum Investment Amount:
-Lump sum minimum amount for HDFC Short Term Fund is ₹100 and for SIP, it is ₹100.
+Lump sum minimum amount for HDFC Ultra Short to Short Term Fund is ₹100 and for SIP, it is ₹100.
 Min Investment Amt
 ₹100
 AUM
-₹13,966Cr
+₹15,011Cr
 1Y Returns
-4.4%
+5.7%
+HDFC Income Plus Arbitrage Active FoF Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 7.32% & 10.37%. The HDFC Income Plus Arbitrage Active FoF Fund comes under the Hybrid category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Income Plus Arbitrage Active FoF Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹2,672Cr
+1Y Returns
+5.0%
+HDFC Money Market Fund Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 7.3% & 6.81%. The HDFC Money Market Fund comes under the Debt category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Money Market Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹28,465Cr
+1Y Returns
+6.5%
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 7.43% & 10.25%. The HDFC Retirement Fund comes under the Hybrid category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Retirement Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹1,521Cr
+1Y Returns
+-1.8%
+HDFC Retirement Fund Equity Plan Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 9.81% & 13.73%. The HDFC Retirement Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Retirement Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹6,711Cr
+1Y Returns
+0.6%
+HDFC Multi Asset Active FoF Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 12.18% & 13.43%. The HDFC Multi Asset Active FoF Fund comes under the Hybrid category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Multi Asset Active FoF Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹5,889Cr
+1Y Returns
+4.5%
+HDFC NIFTY Next 50 Index Fund Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 13.42% & 12.16%. The HDFC NIFTY Next 50 Index Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC NIFTY Next 50 Index Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹2,554Cr
+1Y Returns
+7.8%
 View Mutual Funds from Other AMCs
 SEE ALL
 Canara Robeco Mutual Fund
