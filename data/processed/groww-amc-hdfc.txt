@@ -250,19 +250,6 @@ Very High
 ₹1,10,118
 Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 year.
 See more
-HDFC Multi Cap Fund
-Equity
-Very High
-20.56
-0.94
-3.2%
-9.2%
-15.9%
---
---
-2
-₹21,151
-Exit load of 1% if redeemed within 1 year.
 HDFC Innovation Fund
 Equity
 Very High
@@ -276,6 +263,19 @@ Very High
 --
 ₹3,495
 Exit load of 1%, if redeemed within 1 month.
+HDFC Multi Cap Fund
+Equity
+Very High
+20.56
+0.94
+3.2%
+9.2%
+15.9%
+--
+--
+2
+₹21,151
+Exit load of 1% if redeemed within 1 year.
 HDFC Focused Fund
 Equity
 Very High
@@ -354,8 +354,8 @@ HDFC Silver ETF FoF Direct Growth
 HDFC Small Cap Fund Direct Growth
 HDFC NIFTY 50 Index Fund Direct Growth
 HDFC Balanced Advantage Fund Direct Growth
-HDFC Multi Cap Fund Direct Growth
 HDFC Innovation Fund Direct Growth
+HDFC Multi Cap Fund Direct Growth
 HDFC Focused Fund Direct Growth
 HDFC Manufacturing Fund Direct Growth
 HDFC Transportation and Logistics Fund Direct Growth
@@ -519,17 +519,6 @@ AUM
 ₹1,10,118Cr
 1Y Returns
 3.2%
-HDFC Multi Cap Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 9.16% & 15.91%. The HDFC Multi Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Multi Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹21,151Cr
-1Y Returns
-3.2%
 HDFC Innovation Fund Direct Growth
 Fund Performance:
 The HDFC Innovation Fund comes under the Equity category of HDFC Mutual Funds.
@@ -541,6 +530,17 @@ AUM
 ₹3,495Cr
 1Y Returns
 28.9%
+HDFC Multi Cap Fund Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 9.16% & 15.91%. The HDFC Multi Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Multi Cap Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹21,151Cr
+1Y Returns
+3.2%
 HDFC Focused Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 15.32% & 19.72%. The HDFC Focused Fund comes under the Equity category of HDFC Mutual Funds.
