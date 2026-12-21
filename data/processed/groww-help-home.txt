@@ -6,7 +6,6 @@ My Account
 Stocks, F&O, IPO & MTF
 Payments & Withdrawals
 Mutual Funds
-FDs
 US Stocks
 Bonds
 
@@ -17,6 +16,5 @@ My Account
 Stocks, F&O, IPO & MTF
 Payments & Withdrawals
 Mutual Funds
-FDs
 US Stocks
 Bonds
