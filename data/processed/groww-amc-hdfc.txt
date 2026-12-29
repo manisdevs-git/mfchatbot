@@ -303,19 +303,6 @@ Very High
 5
 ₹30,230
 Exit load of 1% if redeemed within 1 year
-HDFC Large Cap Fund
-Equity
-Very High
-1,272.42
-1.0
--0.3%
-7.3%
-12.4%
-13.5%
-13.6%
-4
-₹41,863
-Exit load of 1% if redeemed within 1 year
 HDFC BSE Sensex Index Fund
 Equity
 Very High
@@ -342,6 +329,19 @@ Very High
 --
 ₹2,212
 Exit load of 1%, if redeemed within 30 days.
+HDFC Large Cap Fund
+Equity
+Very High
+1,272.42
+1.0
+-0.3%
+7.3%
+12.4%
+13.5%
+13.6%
+4
+₹41,863
+Exit load of 1% if redeemed within 1 year
 View All
 Returns calculator
 Fund Name
@@ -358,9 +358,9 @@ HDFC Balanced Advantage Fund Direct Growth
 HDFC Multi Cap Fund Direct Growth
 HDFC Liquid Direct Plan Growth
 HDFC Focused Fund Direct Growth
-HDFC Large Cap Fund Direct Growth
 HDFC BSE Sensex Index Fund Direct Growth
 HDFC Transportation and Logistics Fund Direct Growth
+HDFC Large Cap Fund Direct Growth
 No Data Available
 Key information
 about HDFC Mutual Fund
@@ -563,17 +563,6 @@ AUM
 ₹30,230Cr
 1Y Returns
 6.5%
-HDFC Large Cap Fund Direct Growth
-Fund Performance:
-The fund's annualized returns for the past 3 years & 5 years has been around 7.29% & 12.43%. The HDFC Large Cap Fund comes under the Equity category of HDFC Mutual Funds.
-Minimum Investment Amount:
-Lump sum minimum amount for HDFC Large Cap Fund is ₹100 and for SIP, it is ₹100.
-Min Investment Amt
-₹100
-AUM
-₹41,863Cr
-1Y Returns
--0.3%
 HDFC BSE Sensex Index Fund Direct Growth
 Fund Performance:
 The fund's annualized returns for the past 3 years & 5 years has been around 5.84% & 8.56%. The HDFC BSE Sensex Index Fund comes under the Equity category of HDFC Mutual Funds.
@@ -596,6 +585,17 @@ AUM
 ₹2,212Cr
 1Y Returns
 13.6%
+HDFC Large Cap Fund Direct Growth
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 7.29% & 12.43%. The HDFC Large Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Large Cap Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+AUM
+₹41,863Cr
+1Y Returns
+-0.3%
 View Mutual Funds from Other AMCs
 SEE ALL
 SBI Mutual Fund
